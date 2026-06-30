@@ -1,0 +1,7 @@
+{
+  "name": "Arjuna Trans: Sistem Optimasi Penjadwalan Travel",
+  "description": "Sistem manajemen operasional biro perjalanan wisata dengan fitur optimasi plotting armada/kru dan monitoring piutang pelanggan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
